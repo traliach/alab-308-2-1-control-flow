@@ -16,3 +16,14 @@ console.log(`Garden area: ${gardenArea} square meters`);
 
 // Garden area: 78.53750000000001 square meters
 
+// Calculate thresholds for 50% 
+const fiftyPercent = gardenArea * 0.5;
+
+console.log(`50% of the garden area: ${fiftyPercent} square meters`);
+
+//Calculate 80% of the garden area
+const eightyPercent = gardenArea * 0.8;
+
+console.log(`80% of the garden area: ${eightyPercent} square meters`);
+
+//80% of the garden area: 62.83 square meters 
