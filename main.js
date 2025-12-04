@@ -32,4 +32,27 @@ console.log(`80% of the garden area: ${eightyPercent} square meters`);
 function getPlantsAfterWeeks(startingCount, weeks) {
     return startingCount * (2 ** weeks);
   }
-  // Example usage:
+  // Predict plant growth for weeks 1, 2, and 3
+for (let weeks = 1; weeks <= 3; weeks++) {
+    const plantCount = getPlantsAfterWeeks(startingPlants, weeks);
+    const usedArea = plantCount * spacePerPlant;
+    let action = "";
+
+    if (usedArea > eightyPercent) {
+      action = "Prune";
+    } else if (usedArea >= fiftyPercent && usedArea <= eightyPercent) {
+      action = "Monitor";
+    } else {
+      action = "Plant more";
+    }
+    console.log(`Week ${weeks}: ${plantCount} plants, ${usedArea} square meters used, ${action}`);
+  // Week 1: 40 plants, 32 square meters used
+  // Week 2: 80 plants, 64 square meters used
+  // Week 3: 160 plants, 128 square meters used
+
+  // Calculate required area for 100 plants
+  const requiredAreaFor100Plants = 100 * spacePerPlant;
+  console.log(`Required area for 100 plants: ${requiredAreaFor100Plants} square meters`);
+  // Required area for 100 plants: 80 square meters     
+
+  }
