@@ -27,3 +27,9 @@ const eightyPercent = gardenArea * 0.8;
 console.log(`80% of the garden area: ${eightyPercent} square meters`);
 
 //80% of the garden area: 62.83 square meters 
+
+// Function to calculate number of plants after a certain number of weeks
+function getPlantsAfterWeeks(startingCount, weeks) {
+    return startingCount * (2 ** weeks);
+  }
+  // Example usage:
